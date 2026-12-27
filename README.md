@@ -1,8 +1,8 @@
-# Geometria Básica
+# Geometria Básica, Trigonometria e Números Complexos
 
-Curso de Geometria Plana em 13 aulas, com publicação de **até duas aulas por dia**. Cada aula tem teoria com demonstrações, exemplos resolvidos, erros comuns, resumo, questões em três níveis com **gabarito comentado** e um código em Python que confere as contas e gera as figuras.
+Curso em 19 aulas: 13 de Geometria Plana, 3 de Trigonometria e 3 de Números Complexos, com publicação de **até duas aulas por dia**. Cada aula tem teoria com demonstrações, exemplos resolvidos, erros comuns, resumo, questões em três níveis com **gabarito comentado** e um código em Python que confere as contas e gera as figuras.
 
-## Aulas
+## Parte 1 – Geometria Plana
 
 | Aula | Assunto | Publicação |
 |---|---|---|
@@ -19,6 +19,22 @@ Curso de Geometria Plana em 13 aulas, com publicação de **até duas aulas por 
 | 11 | Consequências da semelhança de triângulos | prevista para 01/01/2027, 18h |
 | 12 | Introdução ao conceito de área | prevista para 02/01/2027, 12h |
 | 13 | Polígonos regulares | prevista para 02/01/2027, 18h |
+
+## Parte 2 – Trigonometria
+
+| Aula | Assunto | Publicação |
+|---|---|---|
+| 14 | Seno, cosseno e tangente de um ângulo agudo | prevista para 03/01/2027, 12h |
+| 15 | Extensão das funções trigonométricas | prevista para 03/01/2027, 18h |
+| 16 | Fórmulas aditivas e leis do seno e do cosseno | prevista para 04/01/2027, 12h |
+
+## Parte 3 – Números Complexos
+
+| Aula | Assunto | Publicação |
+|---|---|---|
+| 17 | Números complexos: forma algébrica | prevista para 04/01/2027, 18h |
+| 18 | Plano de Argand-Gauss | prevista para 05/01/2027, 12h |
+| 19 | Forma trigonométrica e forma exponencial | prevista para 05/01/2027, 18h |
 
 ## Como estudar
 
@@ -41,4 +57,4 @@ O programa para com um aviso se algum resultado não coincidir com o do texto. A
 
 ## Material de referência
 
-A sequência dos assuntos segue o Volume 1 (Módulo 1, aulas 1 a 13) da apostila *Geometria Básica*, da Fundação CECIERJ/CEDERJ, em uma edição de 2005. A apostila não está incluída aqui. Os textos, as figuras e as questões deste repositório foram escritos para este curso.
+A sequência dos assuntos segue material da Fundação CECIERJ/CEDERJ. As aulas 1 a 13 correspondem ao Volume 1 (Módulo 1) da apostila *Geometria Básica*, em uma edição de 2005. As aulas 14 a 19 correspondem às aulas 1 a 6 do Volume 2 (Módulo 2), de Celso Costa e, nas três últimas, também de Roberto Geraldo Tavares Arnaut. As apostilas não estão incluídas aqui. Os textos, as figuras e as questões deste repositório foram escritos para este curso.
