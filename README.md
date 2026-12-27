@@ -1,24 +1,24 @@
 # Geometria Básica
 
-Curso de Geometria Plana em 13 aulas, com publicação de **uma aula por dia**. Cada aula tem teoria com demonstrações, exemplos resolvidos, erros comuns, resumo, questões em três níveis com **gabarito comentado** e um código em Python que confere as contas e gera as figuras.
+Curso de Geometria Plana em 13 aulas, com publicação de **até duas aulas por dia**. Cada aula tem teoria com demonstrações, exemplos resolvidos, erros comuns, resumo, questões em três níveis com **gabarito comentado** e um código em Python que confere as contas e gera as figuras.
 
 ## Aulas
 
 | Aula | Assunto | Publicação |
 |---|---|---|
 | 1 | [Noções elementares](aula-01-nocoes-elementares) | disponível |
-| 2 | Congruência de segmentos e ângulos | prevista para 28/12/2026 |
-| 3 | Triângulos: classificação e congruência | prevista para 29/12/2026 |
-| 4 | Ângulos externos de um triângulo | prevista para 30/12/2026 |
-| 5 | Perpendicularidade e paralelismo | prevista para 31/12/2026 |
-| 6 | Polígonos | prevista para 01/01/2027 |
-| 7 | Círculos | prevista para 02/01/2027 |
-| 8 | Teorema de Tales | prevista para 03/01/2027 |
-| 9 | Pontos notáveis de um triângulo | prevista para 04/01/2027 |
-| 10 | Semelhança de triângulos | prevista para 05/01/2027 |
-| 11 | Consequências da semelhança de triângulos | prevista para 06/01/2027 |
-| 12 | Introdução ao conceito de área | prevista para 07/01/2027 |
-| 13 | Polígonos regulares | prevista para 08/01/2027 |
+| 2 | Congruência de segmentos e ângulos | prevista para 28/12/2026, 12h |
+| 3 | Triângulos: classificação e congruência | prevista para 28/12/2026, 18h |
+| 4 | Ângulos externos de um triângulo | prevista para 29/12/2026, 12h |
+| 5 | Perpendicularidade e paralelismo | prevista para 29/12/2026, 18h |
+| 6 | Polígonos | prevista para 30/12/2026, 12h |
+| 7 | Círculos | prevista para 30/12/2026, 18h |
+| 8 | Teorema de Tales | prevista para 31/12/2026, 12h |
+| 9 | Pontos notáveis de um triângulo | prevista para 31/12/2026, 18h |
+| 10 | Semelhança de triângulos | prevista para 01/01/2027, 12h |
+| 11 | Consequências da semelhança de triângulos | prevista para 01/01/2027, 18h |
+| 12 | Introdução ao conceito de área | prevista para 02/01/2027, 12h |
+| 13 | Polígonos regulares | prevista para 02/01/2027, 18h |
 
 ## Como estudar
 
