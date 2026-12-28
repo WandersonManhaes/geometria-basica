@@ -297,4 +297,4 @@ R(n)=1+\frac{n(n+1)}2 .
 
 [`aula01.py`](aula01.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Início](../README.md)
+[Início](../README.md) | [Aula 2](../aula-02-congruencia-segmentos-angulos)
