@@ -282,4 +282,4 @@ O ponteiro dos minutos anda $`6^\circ`$ por minuto: $`20\cdot6=120^\circ`$. O da
 
 [`aula02.py`](aula02.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 1](../aula-01-nocoes-elementares) | [Início](../README.md)
+[Aula 1](../aula-01-nocoes-elementares) | [Início](../README.md) | [Aula 3](../aula-03-triangulos-congruencia)
