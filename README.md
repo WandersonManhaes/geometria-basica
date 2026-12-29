@@ -9,7 +9,7 @@ Curso em 19 aulas: 13 de Geometria Plana, 3 de Trigonometria e 3 de Números Com
 | 1 | [Noções elementares](aula-01-nocoes-elementares) | disponível |
 | 2 | [Congruência de segmentos e ângulos](aula-02-congruencia-segmentos-angulos) | disponível |
 | 3 | [Triângulos: classificação e congruência](aula-03-triangulos-congruencia) | disponível |
-| 4 | Ângulos externos de um triângulo | prevista para 29/12/2026, 12h |
+| 4 | [Ângulos externos de um triângulo](aula-04-angulos-externos) | disponível |
 | 5 | Perpendicularidade e paralelismo | prevista para 29/12/2026, 18h |
 | 6 | Polígonos | prevista para 30/12/2026, 12h |
 | 7 | Círculos | prevista para 30/12/2026, 18h |

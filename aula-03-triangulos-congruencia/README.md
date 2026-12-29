@@ -253,4 +253,4 @@ Por LLL, $`AEF\equiv PGH`$. Logo $`E\hat AF\equiv G\hat PH`$: o ângulo copiado 
 
 [`aula03.py`](aula03.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 2](../aula-02-congruencia-segmentos-angulos) | [Início](../README.md)
+[Aula 2](../aula-02-congruencia-segmentos-angulos) | [Início](../README.md) | [Aula 4](../aula-04-angulos-externos)
