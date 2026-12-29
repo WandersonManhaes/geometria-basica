@@ -308,4 +308,4 @@ No triângulo $`ACE`$, a desigualdade triangular dá $`AE<AC+CE`$, ou seja, $`2\
 
 [`aula04.py`](aula04.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 3](../aula-03-triangulos-congruencia) | [Início](../README.md)
+[Aula 3](../aula-03-triangulos-congruencia) | [Início](../README.md) | [Aula 5](../aula-05-perpendicularidade-paralelismo)
