@@ -304,4 +304,4 @@ Na construção da Proposição 3, $`AE=10-6=4`$. O triângulo $`AED`$ é isósc
 
 [`aula06.py`](aula06.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 5](../aula-05-perpendicularidade-paralelismo) | [Início](../README.md)
+[Aula 5](../aula-05-perpendicularidade-paralelismo) | [Início](../README.md) | [Aula 7](../aula-07-circulos)

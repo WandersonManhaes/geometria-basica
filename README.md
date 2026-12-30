@@ -12,7 +12,7 @@ Curso em 19 aulas: 13 de Geometria Plana, 3 de Trigonometria e 3 de Números Com
 | 4 | [Ângulos externos de um triângulo](aula-04-angulos-externos) | disponível |
 | 5 | [Perpendicularidade e paralelismo](aula-05-perpendicularidade-paralelismo) | disponível |
 | 6 | [Polígonos](aula-06-poligonos) | disponível |
-| 7 | Círculos | prevista para 30/12/2026, 18h |
+| 7 | [Círculos](aula-07-circulos) | disponível |
 | 8 | Teorema de Tales | prevista para 31/12/2026, 12h |
 | 9 | Pontos notáveis de um triângulo | prevista para 31/12/2026, 18h |
 | 10 | Semelhança de triângulos | prevista para 01/01/2027, 12h |
