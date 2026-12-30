@@ -333,4 +333,4 @@ pelo Corolário 5 da Aula 4. A igualdade ocorre só quando $`X`$ é o ponto em q
 
 [`aula05.py`](aula05.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 4](../aula-04-angulos-externos) | [Início](../README.md)
+[Aula 4](../aula-04-angulos-externos) | [Início](../README.md) | [Aula 6](../aula-06-poligonos)
