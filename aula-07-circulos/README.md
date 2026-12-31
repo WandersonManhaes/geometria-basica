@@ -301,4 +301,4 @@ Pela Proposição 3, os segmentos de tangente que partem de um mesmo vértice s�
 
 [`aula07.py`](aula07.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 6](../aula-06-poligonos) | [Início](../README.md)
+[Aula 6](../aula-06-poligonos) | [Início](../README.md) | [Aula 8](../aula-08-teorema-de-tales)
