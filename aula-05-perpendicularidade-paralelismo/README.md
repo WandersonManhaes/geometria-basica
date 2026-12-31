@@ -45,7 +45,7 @@ Se $`P\notin r`$, o ponto $`Q`$ em que a perpendicular por $`P`$ corta $`r`$ é 
 
 **Demonstração.** O triângulo $`PQA`$ tem ângulo reto em $`Q`$. Pelo Corolário 3 da Aula 4, o maior lado é o oposto a $`\hat Q`$, que é $`\overline{PA}`$. $`\blacksquare`$
 
-Por isso, define-se a **distância de $`P`$ a $`r`$** como a medida $`PQ`$. Se $`P\in r`$, a distância é zero.
+Por isso, define-se a **distância** de $`P`$ a $`r`$ como a medida $`PQ`$. Se $`P\in r`$, a distância é zero.
 
 O **reflexo** de $`P`$ em relação a $`r`$ é o ponto $`P'`$ da perpendicular tal que $`Q`$ é o ponto médio de $`\overline{PP'}`$. O reflexo de um ponto de $`r`$ é ele mesmo.
 
@@ -333,4 +333,4 @@ pelo Corolário 5 da Aula 4. A igualdade ocorre só quando $`X`$ é o ponto em q
 
 [`aula05.py`](aula05.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 4](../aula-04-angulos-externos) | [Início](../README.md) | [Aula 6](../aula-06-poligonos)
+[Aula 4](../aula-04-angulos-externos) | [Início](../README.md)

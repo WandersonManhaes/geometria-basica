@@ -94,7 +94,7 @@ A relação "**estar entre**" só faz sentido para pontos **distintos e colinear
 >
 > **O2.** Dados dois pontos distintos $`A`$ e $`B`$, existe um ponto $`C`$ entre $`A`$ e $`B`$ e existe um ponto $`D`$ tal que $`A`$ está entre $`D`$ e $`B`$.
 
-Dizer que "$`B`$ está entre $`A`$ e $`C`$" é o mesmo que dizer que "$`B`$ está entre $`C`$ e $`A`$".
+Dizer que $`B`$ está entre $`A`$ e $`C`$ é o mesmo que dizer que $`B`$ está entre $`C`$ e $`A`$.
 
 O axioma O1 exclui, por exemplo, o círculo: em uma linha fechada, não faz sentido dizer qual de três pontos está entre os outros dois. O axioma O2 diz que a reta não tem "buracos" entre dois pontos e nunca termina.
 
@@ -219,7 +219,7 @@ Para $`D`$: $`1>0`$ e $`3\cdot2-1=5>0`$. Está no interior. Para $`E`$: $`2>0`$,
 
 **Exemplo 8 (regiões do plano).** Quatro retas, duas a duas concorrentes e sem três passando pelo mesmo ponto, dividem o plano em quantas regiões?
 
-Com zero retas há 1 região. A $`k`$-ésima reta corta as $`k-1`$ anteriores em $`k-1`$ pontos e fica dividida em $`k`$ partes. Cada parte divide uma região em duas, o que acrescenta $`k`$ regiões. O total é $`1+1+2+3+4=11`$. Em geral, com $`n`$ retas:
+Com zero retas há 1 região. A reta de número $`k`$ corta as $`k-1`$ anteriores em $`k-1`$ pontos e fica dividida em $`k`$ partes. Cada parte divide uma região em duas, o que acrescenta $`k`$ regiões. O total é $`1+1+2+3+4=11`$. Em geral, com $`n`$ retas:
 
 ```math
 R(n)=1+\frac{n(n+1)}2 .
@@ -297,4 +297,4 @@ R(n)=1+\frac{n(n+1)}2 .
 
 [`aula01.py`](aula01.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Início](../README.md) | [Aula 2](../aula-02-congruencia-segmentos-angulos)
+[Início](../README.md)

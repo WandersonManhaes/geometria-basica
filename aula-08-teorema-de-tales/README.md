@@ -32,9 +32,9 @@ Outro fato que usaremos: **a ordem se conserva**. Se $`B`$ está entre $`A`$ e $
 
 Em $`ABHE`$, os lados opostos são paralelos, então ele é um paralelogramo e $`EH=AB`$. Do mesmo modo, em $`BCLF`$, $`FL=BC`$. (Se $`E=A`$, então $`H=B`$, e $`EH=AB`$ de imediato. O mesmo vale se $`F=B`$.) Logo $`EH=FL`$.
 
-*Se $`t\parallel s`$*, então $`H=F`$ e $`L=G`$, e $`EF=EH=FL=FG`$.
+*Primeiro caso:* $`t\parallel s`$. Então $`H=F`$ e $`L=G`$, e $`EF=EH=FL=FG`$.
 
-*Se $`t`$ não é paralela a $`s`$*, compare os triângulos $`EHF`$ e $`FLG`$:
+*Segundo caso:* $`t`$ não é paralela a $`s`$. Compare os triângulos $`EHF`$ e $`FLG`$:
 
 - $`EH=FL`$, como vimos;
 - $`H\hat EF\equiv L\hat FG`$, correspondentes nas paralelas $`\overleftrightarrow{EH}`$ e $`\overleftrightarrow{FL}`$, com a transversal $`t`$;
