@@ -299,4 +299,4 @@ O Corolário 2 não fala de $`DE`$. Trace por $`E`$ a paralela a $`\overleftrigh
 
 [`aula08.py`](aula08.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 7](../aula-07-circulos) | [Início](../README.md)
+[Aula 7](../aula-07-circulos) | [Início](../README.md) | [Aula 9](../aula-09-pontos-notaveis)
