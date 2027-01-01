@@ -258,4 +258,4 @@ Repare no que aconteceu. O triângulo $`OTP`$ é retângulo em $`T`$, e obtivemo
 
 [`aula10.py`](aula10.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 9](../aula-09-pontos-notaveis) | [Início](../README.md)
+[Aula 9](../aula-09-pontos-notaveis) | [Início](../README.md) | [Aula 11](../aula-11-consequencias-semelhanca)
