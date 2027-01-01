@@ -308,4 +308,4 @@ Seja $`O`$ o encontro das diagonais, ponto médio de $`\overline{BD}`$. No triâ
 
 [`aula09.py`](aula09.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 8](../aula-08-teorema-de-tales) | [Início](../README.md)
+[Aula 8](../aula-08-teorema-de-tales) | [Início](../README.md) | [Aula 10](../aula-10-semelhanca-triangulos)

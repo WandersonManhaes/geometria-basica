@@ -15,7 +15,7 @@ Curso em 19 aulas: 13 de Geometria Plana, 3 de Trigonometria e 3 de Números Com
 | 7 | [Círculos](aula-07-circulos) | disponível |
 | 8 | [Teorema de Tales](aula-08-teorema-de-tales) | disponível |
 | 9 | [Pontos notáveis de um triângulo](aula-09-pontos-notaveis) | disponível |
-| 10 | Semelhança de triângulos | prevista para 01/01/2027, 12h |
+| 10 | [Semelhança de triângulos](aula-10-semelhanca-triangulos) | disponível |
 | 11 | Consequências da semelhança de triângulos | prevista para 01/01/2027, 18h |
 | 12 | Introdução ao conceito de área | prevista para 02/01/2027, 12h |
 | 13 | Polígonos regulares | prevista para 02/01/2027, 18h |
